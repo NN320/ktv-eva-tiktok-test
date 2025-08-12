@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8">
+<title>Redirecting…</title>
+<p>Redirecting…</p>
+<script>
+  const target = "https://fbuistzai9.execute-api.ap-northeast-1.amazonaws.com/tiktok/oauth/callback";
+  const qs = location.search || "";
+  location.replace(target + qs);
+</script>
+<noscript>
+  <a id="nj" href="https://fbuistzai9.execute-api.ap-northeast-1.amazonaws.com/tiktok/oauth/callback">Continue</a>
+  <script>document.getElementById('nj').href += location.search;</script>
+</noscript>
